@@ -1,6 +1,6 @@
 # ticket-to-mail
 
-[![tests](https://github.com/hggag/TicketToMail/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/TicketToMail/actions/workflows/test.yml)
+[![tests](https://github.com/hggag/ticket-to-mail/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/ticket-to-mail/actions/workflows/test.yml)
 ![Manifest V3](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?logo=googlechrome&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 
@@ -110,6 +110,6 @@ What is covered:
 ## Author
 
 **Mohamed Hagag** — Front-End Developer moving into Software Testing / QA  
-[GitHub](https://github.com/hggag) · [LinkedIn](https://www.linkedin.com/in/mohamed-hagag-dev)
+[GitHub](https://github.com/hggag) · LinkedIn: mohamed-hagag-dev
 
 © 2026 Mohamed Hagag. Portfolio sample, all rights reserved.
