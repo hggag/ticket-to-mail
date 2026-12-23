@@ -110,6 +110,6 @@ What is covered:
 ## Author
 
 **Mohamed Hagag** — Front-End Developer moving into Software Testing / QA  
-[GitHub](https://github.com/hggag) · [LinkedIn](#) <!-- add your LinkedIn URL -->
+[GitHub](https://github.com/hggag) · [LinkedIn](https://www.linkedin.com/in/mohamed-hagag-dev)
 
 © 2026 Mohamed Hagag. Portfolio sample, all rights reserved.
