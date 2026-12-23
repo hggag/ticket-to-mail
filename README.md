@@ -1,4 +1,4 @@
-# TicketToMail — Complaint Routing Assistant
+# ticket-to-mail
 
 [![tests](https://github.com/hggag/TicketToMail/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/TicketToMail/actions/workflows/test.yml)
 ![Manifest V3](https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?logo=googlechrome&logoColor=white)
