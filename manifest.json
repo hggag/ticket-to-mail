@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "TicketToMail",
+  "version": "2.0.0",
+  "description": "Complaint routing and e-mail preparation assistant for helpdesk and Outlook workflows.",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": [
+    "https://orders.yourcompany.example.com/*",
+    "https://helpdesk.yourcompany.example.com/*",
+    "https://ticketing.yourcompany.example.com/*",
+    "https://outlook.office.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://orders.yourcompany.example.com/*",
+        "https://helpdesk.yourcompany.example.com/*",
+        "https://ticketing.yourcompany.example.com/*",
+        "https://outlook.office.com/*"
+      ],
+      "js": [
+        "lib/helpers.js",
+        "lib/routing-config.js",
+        "lib/routing.js",
+        "lib/templates.js",
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_title": "Extract to Outlook"
+  }
+}

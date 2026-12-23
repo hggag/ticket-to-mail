@@ -1,0 +1,13 @@
+{
+  "name": "ticket-to-mail",
+  "version": "2.0.0",
+  "description": "Chrome extension (Manifest V3) that routes customer complaints and prepares the e-mail in Outlook",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Mohamed Hagag"
+}
